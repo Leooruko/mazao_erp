@@ -1,0 +1,11 @@
+# Secrets. .env.example stays tracked.
+.env
+*.env
+.env.bak
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+staticfiles/
+*.log
